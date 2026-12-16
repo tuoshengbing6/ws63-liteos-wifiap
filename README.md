@@ -3,7 +3,7 @@
 《物联网操作系统原理（LiteOS）》期末答辩项目。项目使用 HiHope_NearLink_DK_WS63E_V03 核心板和 fbb_ws63 LiteOS SDK，基于 SDK 自带的 wifiap 示例，完成 SoftAP 热点与 DHCP 服务器配置。
 
 - **班级**：25 级物联网一班
-- **提交人**：庹胜兵（20250302032）
+- **提交人**：代江游（20250302015）
 - **指导教师**：夏先玉
 - **项目仓库**：<https://github.com/tuoshengbing6/ws63-liteos-wifiap>
 - **平台**：HiHope_NearLink_DK_WS63E_V03
@@ -68,8 +68,8 @@ python fbb.py build ws63-liteos-app
 
 详细步骤见 [docs/烧录与截图说明.md](docs/烧录与截图说明.md)。原实训要求的两张截图文件名为：
 
-- `20250302032_串口信息.png`
-- `20250302032_手机连接热点.png`
+- `20250302015_串口信息.png`
+- `20250302015_手机连接热点.png`
 
 ## 项目文档
 
