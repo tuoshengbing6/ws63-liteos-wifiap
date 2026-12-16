@@ -1,0 +1,7 @@
+SoftAP try enable.
+SoftAp start success.
+SSID: dy
+Password: 12345678
+SoftAP IP: 192.168.63.1
+
+说明：实际日志中还会夹有 SDK 的 WiFi 初始化、DHCP 等启动打印。
